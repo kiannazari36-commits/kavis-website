@@ -1,4 +1,4 @@
--- Behaviour tests: lessons without a course (migration 20261128093000). Run in a fresh database after 10..60.
+-- Behaviour tests: lessons without a course (migration 20261128151840). Run in a fresh database after 10..60.
 \set ON_ERROR_STOP 1
 create or replace function pg_temp.ok(cond boolean, label text) returns text language sql as
   $$ select case when cond then 'PASS ' else 'FAIL ' end || label $$;
