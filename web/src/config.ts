@@ -3,7 +3,7 @@
 // Store pages of the apps. Empty = not published yet: the button shows "Yakında" and cannot be clicked.
 // Put the real link here when the app is live (see TODO.md).
 /** Kavis Study iPhone / iPad app on the App Store. */
-export const APP_STORE_URL = '';
+export const APP_STORE_URL = 'https://apps.apple.com/tr/app/kavis-study/id6834355268';
 /** Android app on Google Play (no Android app yet, CLAUDE.md). */
 export const PLAY_STORE_URL = '';
 /** Mac app on the Mac App Store. */

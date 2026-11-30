@@ -164,7 +164,7 @@ Everything that is not finished yet. Updated after every step.
 - [x] Exam center (`/exam`, design ScrReview "exam" / "examAll" / "setWeek", 27 Oct 2026): home tile "Sınav merkezi" opens it; exam week card from `course_exams`, "Değiştir" dialog (kind + each course's day, writes `course_exams` like the iPhone), course exam or general exam, 20 / 40 / 60 questions, weak-topic focus; Edge `build-exam` puts it together, the quiz page plays it (`/quiz?quiz=<id>`, graded by `grade-quiz`). Checked locally with test1 (built from 14 ready questions, graded 57%)
 - [x] `build-exam`, `import-timetable`, `group-sections`, `process-recording` now refuse after the trial (403 `locked`, `can_use('generate')`): **LIVE since 27 Oct 2026**: `build-exam` v3, `import-timetable` v2, `group-sections` v2, `process-recording` v2 (JWT setting unchanged; live answer without login checked: 401). Tried locally with an expired-trial fake account (403 `locked`); not tried live (no live test account on purpose)
 - [x] The nightly `daily-planner` that makes the `review_sessions` row is still missing (the review box only shows when a row exists, e.g. from the example data) (done: the nightly `daily-planner` is live)
-- [ ] Turn on the App Store button when the iPhone app is live: put the link in `APP_STORE_URL` (`web/src/config.ts`). Until then every store button shows "Yakında" and cannot be clicked (landing, Premium page, share link page)
+- [x] (30 Nov 2026) Turn on the App Store button: `APP_STORE_URL` (`web/src/config.ts`) set to the Turkey store page (landing, Premium page, share link page). The app is only in the Turkey store: if more countries are added in App Store Connect, change the link to one without `/tr/`.
 - [ ] Same for Google Play (`PLAY_STORE_URL`) and the Mac App Store (`MAC_STORE_URL`) when those apps exist; then update the line under the store buttons (`storesSoon`)
 
 ## Web fixes (26 Oct 2026, from Kian's checks)
@@ -307,7 +307,7 @@ Technical notes and decisions:
 - [x] 2-device limit on the server (RPC `register_device`, the web counts as one)
 - [ ] KVKK texts and privacy policy (and terms of use): drafts written and linked from sign-up, the site and the paywall; a lawyer must still check them and the `[PLACEHOLDERS]` must be filled; remove the "draft" banner then
 - [x] Sample data removed from the code (27 Oct 2026): the web has no sample answers / sample lesson left, the `?lang=` test switch is gone, `supabase/seed.sql` is deleted (it deleted and re-made one account's courses when run, so it was dangerous). **Live database cleaned 27 Oct 2026 with Kian's OK:** the 4 empty example courses (Farmasötik Kimya II, Toksikoloji, Farmasötik Teknoloji III, Farmakognozi) were deleted; Farmakoterapi, Kian's 3 lessons, his 6 quizzes with questions and every other student's data were checked afterwards and are unchanged (13 courses, 7 lessons left). Left on purpose: 6 timetable rows (now without a course), the example exam period 27–31 Oct
-- [ ] Then remove noindex: `web/public/robots.txt`, the robots meta tag in `web/index.html` and the `X-Robots-Tag` header in `web/vercel.json`
+- [x] (30 Nov 2026) noindex removed: `web/public/robots.txt`, the robots meta tag in `web/index.html` and the `X-Robots-Tag` header in `web/vercel.json`
 - [x] Custom domain kavis.study in Vercel (live, checked 9 Nov 2026)
 
 ## Live (27 Oct 2026, with Kian's yes): server jobs
@@ -464,10 +464,11 @@ Still open, in this order:
 - [x] 28 Nov 2026 (live, Kian approved): demo account got the folder "Farmakoloji" with both lessons (they were invisible without a course) and `trial_usage.lessons` = 1, so the reviewer sees them and can upload one PDF.
 - [x] **Bug (found 28 Nov 2026):** a lesson with no course (`materials.course_id` null) shows in no list on iOS or web; upload allows it when the student has no course. 7 lessons of 6 users (incl. the 2 demo ones, now fixed). **Fixed and live 28 Nov 2026** (`20261128151840_default_course.sql`, `tests/70_default_course.sql`; 18/18 PASS locally, older tests unchanged; live: 5 hidden lessons of 5 users moved into a "Genel"/"General" folder, 0 hidden left, no new advisor warnings).
 - [x] **28 Nov 2026 12:25: version 1.0 (build 8) submitted to App Review** with the subscription group "Premium" and both subscriptions (4 items, "Waiting for Review", manual release). During review: nobody signs in to the demo account, its password and the server list `SANDBOX_ALLOWED_USER_IDS` stay as they are.
-- [ ] After approval, before pressing Release: `APNS_ENV=production` + switch on the `send-notifications` cron job (live, needs Kian's yes), set `APP_STORE_URL` in `web/src/config.ts`, remove noindex.
+- [x] After approval: `APNS_ENV=production` + `send-notifications` cron job on, `APP_STORE_URL` set, noindex removed (done 30 Nov 2026, see below).
 - [x] **APPROVED by Apple** (e-mails seen 30 Nov 2026): iOS 1.0 + subscription group + 2 subscriptions "eligible for distribution". Manual release, not released yet. App Store address: https://apps.apple.com/app/kavis-study/id6834355268
 - [x] 30 Nov 2026 (live): `APNS_ENV=production` (set by Kian) and cron job `send-notifications` switched ON; first run marked 143 old rows as sent without pushing. Real push to a TestFlight / App Store install not confirmed yet.
 - [x] 30 Nov 2026: test push arrived on Kian's iPhone (TestFlight, production APNs). **1.0 released by Kian** (App Store Connect: "Ready for Distribution", 11:25). Store page still 404 right after release (can take up to 24 h).
-- [ ] Once https://apps.apple.com/tr/app/id6834355268 opens: `APP_STORE_URL` in `web/src/config.ts`, remove noindex (`web/index.html`, `web/vercel.json`), push, check the live site.
+- [x] 30 Nov 2026 15:35: store page https://apps.apple.com/tr/app/id6834355268 is open (US, DE, GB, SA, AE give 404: Turkey only). Web store link added and noindex removed, pushed to `main`.
+- [ ] Kian: download the app from the App Store and try it once (purchases there cost real money).
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.

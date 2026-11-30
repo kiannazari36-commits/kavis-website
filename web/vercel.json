@@ -20,15 +20,6 @@
       "source": "/(.*)",
       "headers": [
         {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
           "key": "Content-Security-Policy",
           "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://lnbfcfxxrqohcnkhlcur.supabase.co; media-src 'self' blob: https://lnbfcfxxrqohcnkhlcur.supabase.co; connect-src 'self' blob: data: https://lnbfcfxxrqohcnkhlcur.supabase.co wss://lnbfcfxxrqohcnkhlcur.supabase.co https://huggingface.co https://*.huggingface.co https://*.hf.co https://cdn.jsdelivr.net; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
         },
