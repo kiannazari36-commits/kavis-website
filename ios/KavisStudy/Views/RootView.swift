@@ -33,9 +33,9 @@ struct RootView: View {
         .overlay { if let sheet = consent.sheet, app.user != nil { AIConsentSheet(sheet: sheet) } }
         .kAnimation(.easeOut(duration: 0.2), value: trial.lockedKey)
         .kAnimation(.easeOut(duration: 0.2), value: consent.sheet == nil)
-        // First time on home with an account that never answered (Apple / Google sign-in): ask once.
-        .task(id: app.route == .home && app.user != nil) {
-            guard app.route == .home, let user = app.user else { return }
+        // First steps or home with an account that never answered (Apple / Google through "log in"): ask once.
+        .task(id: (app.route == .home || app.route == .onboarding) && app.user != nil) {
+            guard app.route == .home || app.route == .onboarding, let user = app.user else { return }
             AIConsent.shared.load(userId: user.id)
             AIConsent.shared.askIfNeeded()
         }

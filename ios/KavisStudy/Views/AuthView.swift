@@ -361,9 +361,22 @@ struct AuthView: View {
 
     private func social(_ provider: AuthProvider) async {
         guard !busy else { return }
+        // Sign-up with Apple / Google needs the same two boxes as sign-up with email.
+        if signup && !consent {
+            toast.show(t("signup.needConsent"))
+            return
+        }
+        if signup && !adult {
+            toast.show(t("consentNeedAdult"))
+            return
+        }
+        let agreed = signup
         ConsentSync.clearStage()
         do {
-            await finish(try await AuthAPI.socialLogIn(provider))
+            let user = try await AuthAPI.socialLogIn(provider)
+            // Boxes ticked here: keep the proof now, so the one-time sheet does not ask again.
+            if agreed { AIConsent.shared.answer(true, userId: user.id, adult: true) }
+            await finish(user)
         } catch AuthFailure.cancel {
             return
         } catch {

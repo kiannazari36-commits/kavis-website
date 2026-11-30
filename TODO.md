@@ -469,6 +469,10 @@ Still open, in this order:
 - [x] 30 Nov 2026 (live): `APNS_ENV=production` (set by Kian) and cron job `send-notifications` switched ON; first run marked 143 old rows as sent without pushing. Real push to a TestFlight / App Store install not confirmed yet.
 - [x] 30 Nov 2026: test push arrived on Kian's iPhone (TestFlight, production APNs). **1.0 released by Kian** (App Store Connect: "Ready for Distribution", 11:25). Store page still 404 right after release (can take up to 24 h).
 - [x] 30 Nov 2026 15:35: store page https://apps.apple.com/tr/app/id6834355268 is open (US, DE, GB, SA, AE give 404: Turkey only). Web store link added and noindex removed, pushed to `main`.
-- [ ] Kian: download the app from the App Store and try it once (purchases there cost real money).
+- [x] Kian: downloaded 1.0 from the App Store and tried it (30 Nov) → found the two bugs below.
+- [x] **Bug in released 1.0 (30 Nov): new iPhone accounts are stuck at the department step** (the screen does not scroll, "Devam" is off screen). Fixed in the code (onboarding scrolls), version 1.0.1 (build 9); checked on the iPhone 17e simulator, 63/63 unit tests. **Not in the App Store yet.**
+- [x] **Bug in 1.0 (30 Nov): "Kayıt ol" with Apple / Google did not require the terms and 18+ boxes.** Fixed in 1.0.1; the one-time consent sheet (Apple / Google through "Giriş yap") now also opens on the first steps. A real Apple / Google sign-in with the fix is not tested yet (check in TestFlight).
+- [ ] Until 1.0.1 is live: optional server hotfix so 1.0 iPhone/iPad accounts skip the first steps (live DB change, needs Kian's yes).
+- [ ] Kian: archive + upload build 9, try in TestFlight, submit version 1.0.1 (ask for expedited review).
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.

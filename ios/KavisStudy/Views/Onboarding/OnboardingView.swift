@@ -27,15 +27,23 @@ struct OnboardingView: View {
     var body: some View {
         VStack(spacing: 0) {
             topBar
-            Group {
-                switch step {
-                case .lang: languageStep
-                case .plan: planStep
-                case .dept: departmentStep
-                default: introStep
+            // Scrolls when a step is taller than the phone (the department list is): the button below always stays on screen.
+            ScrollView {
+                Group {
+                    switch step {
+                    case .lang: languageStep
+                    case .plan: planStep
+                    case .dept: departmentStep
+                    default: introStep
+                    }
                 }
+                .frame(maxWidth: .infinity, alignment: .top)
+                .padding(.bottom, 8)
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollDismissesKeyboard(.interactively)
+            .id(step) // each step starts at its top
+            .frame(maxHeight: .infinity)
             footer
         }
         .background(KPhone.homeBg.ignoresSafeArea())
@@ -71,8 +79,9 @@ struct OnboardingView: View {
             }
         }
         .padding(.horizontal, 24)
-        .frame(height: 44)
+        .frame(minHeight: 44) // the logo is taller than 44: scrolled content must start below it
         .padding(.top, KLayout.top(54, minimum: 6) + 8)
+        .padding(.bottom, 4)
     }
 
     private var footer: some View {
