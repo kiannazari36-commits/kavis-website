@@ -469,3 +469,4 @@ Still open, in this order:
 - [x] 30 Nov 2026 (live): `APNS_ENV=production` (set by Kian) and cron job `send-notifications` switched ON; first run marked 143 old rows as sent without pushing. Real push to a TestFlight / App Store install not confirmed yet.
 - [x] 30 Nov 2026: test push arrived on Kian's iPhone (TestFlight, production APNs). **1.0 released by Kian** (App Store Connect: "Ready for Distribution", 11:25). Store page still 404 right after release (can take up to 24 h).
 - [ ] Once https://apps.apple.com/tr/app/id6834355268 opens: `APP_STORE_URL` in `web/src/config.ts`, remove noindex (`web/index.html`, `web/vercel.json`), push, check the live site.
+- [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
