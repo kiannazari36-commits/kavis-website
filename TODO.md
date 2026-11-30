@@ -473,6 +473,7 @@ Still open, in this order:
 - [x] **Bug in released 1.0 (30 Nov): new iPhone accounts are stuck at the department step** (the screen does not scroll, "Devam" is off screen). Fixed in the code (onboarding scrolls), version 1.0.1 (build 9); checked on the iPhone 17e simulator, 63/63 unit tests. **Not in the App Store yet.**
 - [x] **Bug in 1.0 (30 Nov): "Kayıt ol" with Apple / Google did not require the terms and 18+ boxes.** Fixed in 1.0.1; the one-time consent sheet (Apple / Google through "Giriş yap") now also opens on the first steps. A real Apple / Google sign-in with the fix is not tested yet (check in TestFlight).
 - [ ] Until 1.0.1 is live: optional server hotfix so 1.0 iPhone/iPad accounts skip the first steps (live DB change, needs Kian's yes).
-- [ ] Kian: archive + upload build 9, try in TestFlight, submit version 1.0.1 (ask for expedited review).
+- [x] Build 9 (1.0.1) archived and uploaded to Apple (30 Nov 17:21).
+- [ ] Kian: try build 9 in TestFlight (new account), then submit version 1.0.1 (ask for expedited review).
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.
