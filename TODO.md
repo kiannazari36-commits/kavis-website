@@ -476,6 +476,7 @@ Still open, in this order:
 - [x] Build 9 (1.0.1) archived and uploaded to Apple (30 Nov 17:21).
 - [x] Kian tried build 9 in TestFlight (1 Dec): no problems.
 - [x] 2 Dec 2026 12:39: version 1.0.1 (build 9) submitted to App Review (Waiting for Review, release automatically, all users at once).
-- [ ] Kian: ask Apple for expedited review (developer.apple.com/contact/app-store/?topic=expedite); wait for the approval e-mail. Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
+- [x] 2 Dec 2026: expedited review requested and accepted by Apple ("We'll expedite review for Kavis Study").
+- [ ] Wait for the 1.0.1 approval e-mail; then check the store shows 1.0.1 and try a new sign-up once from the App Store build. Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.
