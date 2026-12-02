@@ -246,3 +246,10 @@ Sonra: P5 (quiz serisi, haftada bir) ve W5 (Android) ile devam. Her videoyu hem 
 - [ ] Son karede logo + kavis.study (web) ya da "App Store: Kavis Study" (iPad).
 
 Not: Çekimden önce her sahnedeki ekranı uygulamada bir kez dene; bir özellik senaryodaki gibi görünmüyorsa o sahneyi ekranda gerçekte olanla değiştir (olmayan bir şeyi gösterme).
+
+---
+
+## 6. Hazır taslak video
+- `docs/reels/W1-pdften-derse-taslak.mp4` (21 sn, 1080x1920): W1'in otomatik taslağı. App Store ekran görüntüleri (sahte demo hesap) + demo PDF + Mac'in Türkçe sesi ("Yelda"). Gerçek ekran kaydı değil; hareketli slayt gibi.
+- Yeniden üretmek için: `python3 docs/reels/make_w1.py <repo klasörü> docs/reels` (ffmpeg gerekir). Seslendirme `say -v Yelda` ile ayrıca eklenir.
+- Paylaşmadan önce: müziği Instagram/TikTok içinden ekle. Ekrandaki ders içeriği demo PDF ile birebir aynı değil (ekran görüntüleri ayrı bir sahte dersten alındı).

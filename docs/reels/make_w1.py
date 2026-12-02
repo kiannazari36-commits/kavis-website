@@ -11,7 +11,7 @@ def font(n, s): return ImageFont.truetype(f"{F}/{n}.ttf", s)
 SS = f"{REPO}/docs/screenshots/iphone-6.9"
 
 def load(p): return Image.open(p).convert("RGB")
-_p = Image.open(f"{SCR}/pdf1.png").convert("RGBA"); pdf = Image.new("RGB", _p.size, "white"); pdf.paste(_p, (0, 0), _p)
+_p = Image.open(f"{SCR}/demo-pdf-sayfa1.png").convert("RGBA"); pdf = Image.new("RGB", _p.size, "white"); pdf.paste(_p, (0, 0), _p)
 home, read = load(f"{SS}/01-ana-sayfa.png"), load(f"{SS}/02-okuma.png")
 ozet, kart, test = load(f"{SS}/04-ders-ozeti.png"), load(f"{SS}/06-kartlar.png"), load(f"{SS}/05-test.png")
 logo = Image.open(f"{REPO}/design/icon_star.png").convert("RGBA")
