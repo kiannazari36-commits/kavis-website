@@ -475,6 +475,7 @@ Still open, in this order:
 - [ ] Until 1.0.1 is live: optional server hotfix so 1.0 iPhone/iPad accounts skip the first steps (live DB change, needs Kian's yes).
 - [x] Build 9 (1.0.1) archived and uploaded to Apple (30 Nov 17:21).
 - [x] Kian tried build 9 in TestFlight (1 Dec): no problems.
-- [ ] Kian: submit version 1.0.1 in App Store Connect (release automatically), then ask for expedited review. Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
+- [x] 2 Dec 2026 12:39: version 1.0.1 (build 9) submitted to App Review (Waiting for Review, release automatically, all users at once).
+- [ ] Kian: ask Apple for expedited review (developer.apple.com/contact/app-store/?topic=expedite); wait for the approval e-mail. Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.
