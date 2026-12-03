@@ -68,6 +68,53 @@ Dayandığı belgeler: `docs/REELS_PLAN.md` (videolar burada tekrar edilmiyor), 
 
 ---
 
+## 2b. Toplantı, ikinci tur: somut reklam fikirleri
+
+Deniz: "Kanalları konuştuk, şimdi reklamın kendisi. Herkes masaya hazır reklam koysun: ilk 2 saniyede ne görünüyor, ekranda hangi yazı var, nerede yayınlanıyor." (REELS_PLAN'daki 10 format burada tekrar edilmiyor; bunlar onların üstüne yeni fikirler.)
+
+### Elif — video reklamları
+| # | Reklam | İlk 2 saniye (kanca) | Ne gösterilir | Ekran yazısı / son kare | Kanal |
+|---|---|---|---|---|---|
+| E1 | **"Hoca 'bu sınavda çıkar' dedi, ben uyuyordum"** | Sırada başını masaya koymuş öğrenci (yüz yok), ses: hocanın "bunu sınavda soruyorum" cümlesi | Ders kaydı yüklenir → "Hocanın vurguları" sekmesi → "Sınavda çıkar" işaretli satır → PDF'teki sayfası açılır | "Hocanın vurguladığı yer, PDF'inde işaretli." / "Kavis Study" | Reels, TikTok |
+| E2 | **"Genel yapay zekâ mı, senin PDF'in mi?"** | Ekran ikiye bölünmüş, aynı soru iki tarafa yazılıyor | Sol: genel, uzun cevap (marka adı yok). Sağ: Kavis asistanı "↗ Sayfa 14" kaynaklı kısa cevap | "Hocan ne dediyse o. Sayfa numarasıyla." | Reels, TikTok, reklam kreatifi |
+| E3 | **"Otobüste ders"** | Kulaklık takan el, otobüs camı | Okuma sayfası → sesli anlatım düğmesi → dinlerken yol | "Yolda dinle, evde quiz çöz." | Reels, Shorts |
+| E4 | **"Her bölüm için" serisi** (5 bölüm) | "Hukuk öğrencisiysen..." / "Mühendislik..." / "Tıp..." | Her bölümün tipik PDF'ine benzeyen demo sayfa → quiz | "Hangi bölüm olursan ol: hocanın PDF'i yeter." | Reels serisi, haftada 2 |
+| E5 | **"Kurucu kimdir?"** | Kian'ın elinde farmakoloji PDF'i yığını | 30 sn: "Eczacılık öğrencisiyim, bunu kendim için yaptım" + uygulama | "Bir öğrenci yaptı, öğrenciler için." | Reels, TikTok, LinkedIn |
+
+### Mert — kampüs ve topluluk reklamları
+| # | Reklam | Nasıl çalışır | Maliyet |
+|---|---|---|---|
+| M1 | **"Sınıfın quiz'i"** | Elçi, dersin PDF'inden hocanın tarzında 10 soruluk quiz yapar; paylaşım linkini kendi sınıf grubuna kendi adıyla atar: "Finale bu sorularla çalıştım, siz de deneyin." Link "uygulamayı indir" sayfasını açar; PDF paylaşılmaz. | 0 |
+| M2 | **"Final kurtarma saati"** | Öğrenci kulübü (izinle) kütüphane/çevrim içi 1 saatlik etkinlik: herkes kendi PDF'ini getirir, birlikte quiz yarışması. Katılmak için indirme şart değil (web de olur). Kulübe teşekkür, en iyi skora Premium kodu. | 0 (kod) |
+| M3 | **Kafe masa kartı** | Kampüs kafesinde, **sahibinin izniyle**, QR'lı küçük masa kartı: "Final PDF'in mi var? kavis.study". Üniversite duvarına afiş yok. | Baskı ~birkaç yüz TL (Kian onayı) |
+| M4 | **Ders notu kanalları** | Telegram/Discord'daki ders notu kanallarının **yöneticisine** yazılır; izin verirse sabit mesaj: "Hocanın PDF'inden quiz ve özet: kavis.study". | 0 |
+| M5 | **Fakülte haberi** | Fakültenin/üniversitenin haber sayfasına ve Instagram'ına "öğrencimiz kendi çalışma uygulamasını yaptı" bilgisi (Duolingo'nun basın yolu). | 0 |
+
+### Zeynep — ücretli reklam ve App Store
+| # | Reklam | Ayrıntı | Maliyet |
+|---|---|---|---|
+| Z1 | **Apple Search Ads Basic** | Türkiye; aranan kelimeler: "pdf özet", "ders notu", "flash kart", "quiz", "sınav çalışma", "ders kaydı". Başka uygulamanın adını hedeflemiyoruz. | Test 50 USD |
+| Z2 | **Android → web reklamı** | Instagram/TikTok reklamı yalnızca Android telefonlara: "Android'desin? Kurulum yok: kavis.study". Tıklayan web'de 3 günlük denemeye kaydolur. | Test 30–50 USD |
+| Z3 | **En iyi organik videoyu öne çıkar** | Yeni reklam çekmiyoruz: 3 gün içinde en çok izlenen organik video (E1/E2 adayı) reklam olur. 18–24 yaş, Türkiye. | Kian'ın belirleyeceği günlük bütçe |
+| Z4 | **App Store "Uygulama İçi Etkinlik"** | App Store Connect'te "Final Haftası Hazırlık" etkinliği; App Store'da ve aramalarda ayrı kart olarak görünür. Ücretsiz. | 0 |
+| Z5 | **Mikro-influencer "bir günüm" videosu** | Tıp/eczacılık/hukuk "study with me" hesapları kendi çalışma günlerinde uygulamayı doğal kullanır; ücret yerine Premium kodu; "işbirliği" etiketi şart. | 0 (kod) |
+
+### Can — eleştiri ve ölçüm
+- **E2:** Karşılaştırmalı reklam Türkiye'de şartlı serbest; rakibin **adı ve logosu kullanılmasın**, "genel yapay zekâ" denilsin, iki cevap da gerçek ekran olsun. Kabul.
+- **E1:** Gerçek bir hocanın sesi ya da kaydı kullanılmaz; ses demo olsun (Kian ya da Mac sesi). Kabul.
+- **E3:** "8 dakikada bütün ders" gibi süre vaadi yok. Kabul.
+- **M2:** Ödül skora bağlı, indirmeye değil; katılım web'den de mümkün. Kabul.
+- **M3:** Yalnızca kafe sahibinin izniyle; üniversite panosu yok. Kabul, ama 2. haftaya kadar bekleyebilir (para gerektirir).
+- **Z2:** İyi fikir, çünkü Türkiye'de öğrencilerin çoğu Android kullanıyor (oran doğrulanmadı). Ama önce yapay zekâ bütçesi.
+- **Ölçüm önerim:** Her reklamın kendi linki olsun. App Store Connect'te kampanya linki (`ct=` adlı parametre: E1, Z5 gibi), web için `kavis.study/?ref=E1`. Hangisi işe yaradı, ancak böyle bilinir. Not: web'de `ref` takibi henüz yok; küçük bir ürün işi.
+
+### Deniz — seçilen reklamlar
+**Bu hafta (3–7 Aralık), parasız:** E5 (kurucu), E1 (hoca vurgusu), M1 (sınıfın quiz'i), Z4 (App Store etkinliği), M5 (fakülte haberi).
+**Gelecek hafta (8–14 Aralık):** E2 (genel YZ / senin PDF'in), E4 serisi başlar, M2 (kulüp etkinliği), Z5 (influencer). **Kian onaylarsa** Z1 (50 USD) ve Z2 (30–50 USD) testleri.
+**3. hafta:** En iyi organik video Z3 ile reklama döner; M3 masa kartları (Kian onaylarsa).
+
+---
+
 ## 3. Haftalık plan
 
 Beklenen indirme sayıları **tahmindir, doğrulanmadı**; gerçek rakamlarla her pazar güncellenecek.
