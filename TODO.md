@@ -478,6 +478,7 @@ Still open, in this order:
 - [x] Kian tried build 9 in TestFlight (1 Dec): no problems.
 - [x] 2 Dec 2026 12:39: version 1.0.1 (build 9) submitted to App Review (Waiting for Review, release automatically, all users at once).
 - [x] 2 Dec 2026: expedited review requested and accepted by Apple ("We'll expedite review for Kavis Study").
-- [ ] Wait for the 1.0.1 approval e-mail; then check the store shows 1.0.1 and try a new sign-up once from the App Store build. Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
+- [x] 1.0.1 approved and live in the Turkish App Store (2 Dec 2026 13:41 TR time). The second stuck account (30 Nov 15:46) has finished its first steps.
+- [ ] Kian: try a new sign-up once from the App Store build (not TestFlight). Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.
