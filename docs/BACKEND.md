@@ -173,6 +173,8 @@ The app never writes AI output, scores, usage counters, subscriptions or shares 
 `accept-terms`, `split-material`, `import-timetable`,
 `explain-term`, `translate`, `assistant`, `generate-quiz`, `grade-quiz`, `generate-summary`, `generate-cards`,
 `apple-verify`, `apple-notifications`, `create-share`, `open-share`,
+- `notify-signup`: called by the trigger `profiles_notify_signup` (after insert on `profiles`, via `private.call_job` with the job key) → e-mails the owner account (ADMIN_USER_IDS first id, else the owner id) "Yeni kullanıcı" with e-mail, provider, time and total accounts (Resend; Mailpit locally). Errors never block a sign-up.
+
 scheduled jobs: none left (`daily-planner`, `send-notifications` built — see above).
 
 ## Decisions (23 Oct 2026)
