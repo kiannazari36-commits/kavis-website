@@ -166,3 +166,13 @@ export function classTomorrowNotice(lang: Lang, classes: TomorrowClass[]) {
     default: return { title: `Yarın ${n} dersin var`, body };
   }
 }
+
+/** One-time nudge for a student who finished sign-up but has uploaded no PDF yet. */
+export function uploadNudgeNotice(lang: Lang) {
+  switch (lang) {
+    case 'en': return { title: 'Shall we start studying?', body: 'Upload your first PDF. In a few minutes it becomes a reading page with summaries, cards and quizzes.' };
+    case 'fa': return { title: 'شروع کنیم؟', body: 'اولین PDF خود را بارگذاری کن. چند دقیقه بعد به صفحهٔ مطالعه با خلاصه، کارت و آزمون تبدیل می‌شود.' };
+    case 'ar': return { title: 'هل نبدأ الدراسة؟', body: 'ارفع أول ملف PDF لك. بعد دقائق يصبح صفحة قراءة مع ملخصات وبطاقات واختبارات.' };
+    default: return { title: 'Çalışmaya başlayalım mı?', body: 'İlk PDF\'ini yükle. Birkaç dakikada özet, kart ve sınavlarla okuma sayfasına dönüşür.' };
+  }
+}

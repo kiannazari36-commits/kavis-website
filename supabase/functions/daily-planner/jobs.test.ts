@@ -1,5 +1,5 @@
 // Run: node --experimental-strip-types supabase/functions/daily-planner/jobs.test.ts
-import { classTomorrowNotice, localNow, pickReview, planNotice, reviewNotice, safeZone, weeklyNotice, zonedToUtc, type ReviewLesson, type ReviewTopic } from './jobs.ts';
+import { classTomorrowNotice, localNow, pickReview, planNotice, reviewNotice, safeZone, uploadNudgeNotice, weeklyNotice, zonedToUtc, type ReviewLesson, type ReviewTopic } from './jobs.ts';
 
 let fails = 0;
 const check = (name: string, ok: boolean) => {
@@ -37,6 +37,8 @@ check('exam passed does not count', pickReview(today, [L('a', { examInDays: -1 }
 check('plan text tr', planNotice('tr', 3, 95, 'Diyabet').body === '3 görev · 1 sa 35 dk · ilk: Diyabet');
 check('review text en', reviewNotice('en', 'Diabetes', 8, 6, 3).title === 'Review day today');
 check('weekly without quizzes', weeklyNotice('tr', 200, 4, null).body === 'Geçen hafta: 3 sa 20 dk · 4 gün');
+check('nudge in all 4 languages', (['tr', 'en', 'fa', 'ar'] as const).every((l) => uploadNudgeNotice(l).title.length > 0 && uploadNudgeNotice(l).body.length > 0));
+check('nudge tr text', uploadNudgeNotice('tr').title === 'Çalışmaya başlayalım mı?');
 check('weekly with quizzes', weeklyNotice('en', 45, 2, 77.6).body.endsWith('quiz average 78%'));
 
 const cl = (t: string, h: string) => ({ title: t, start_time: h });

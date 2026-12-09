@@ -12,7 +12,7 @@
 import { createClient, type SupabaseClient } from 'npm:@supabase/supabase-js@2';
 import { build } from '../build-plan/build.ts';
 import { addDays, daysBetween, mondayOf } from '../build-plan/planner.ts';
-import { classTomorrowNotice, localNow, pickReview, planNotice, PLANNER_HOUR, reviewNotice, safeZone, weeklyNotice, zonedToUtc, type Lang, type ReviewLesson, type ReviewTopic } from './jobs.ts';
+import { classTomorrowNotice, localNow, pickReview, planNotice, PLANNER_HOUR, reviewNotice, safeZone, uploadNudgeNotice, weeklyNotice, zonedToUtc, type Lang, type ReviewLesson, type ReviewTopic } from './jobs.ts';
 
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
 
@@ -36,7 +36,7 @@ type Student = {
   weekly_report: boolean;
   class_remind_day_before: boolean;
   class_remind_time: string;
-  profiles: { app_lang: string; created_at: string } | null;
+  profiles: { app_lang: string; created_at: string; onboarding_done: boolean } | null;
 };
 
 Deno.serve(async (req) => {
@@ -54,7 +54,7 @@ Deno.serve(async (req) => {
   for (let from = 0; ; from += 1000) {
     let q = db
       .from('user_settings')
-      .select('user_id, time_zone, plan_mode, notify_time, review_reminder, weekly_report, class_remind_day_before, class_remind_time, profiles(app_lang, created_at)')
+      .select('user_id, time_zone, plan_mode, notify_time, review_reminder, weekly_report, class_remind_day_before, class_remind_time, profiles(app_lang, created_at, onboarding_done)')
       .order('user_id')
       .range(from, from + 999);
     if (typeof body.user_id === 'string') q = q.eq('user_id', body.user_id);
@@ -145,6 +145,17 @@ async function runStudent(db: SupabaseClient, s: Student, tz: string, today: str
       if (classes?.length) {
         rows.push({ kind: 'class_tomorrow', ...classTomorrowNotice(lang, classes), data: { to: '/schedule', day: today }, send_at: classSendAt });
       }
+    }
+  }
+
+  // One-time nudge: sign-up finished at least 20 hours ago, still no PDF (or any lesson), never nudged before.
+  if (s.profiles?.onboarding_done && Date.parse(s.profiles.created_at) <= (notBefore || Date.now()) - 20 * 3600_000) {
+    const [{ count: lessons }, { count: nudged }] = await Promise.all([
+      db.from('materials').select('id', { count: 'exact', head: true }).eq('user_id', uid),
+      db.from('notifications').select('id', { count: 'exact', head: true }).eq('user_id', uid).eq('kind', 'upload_nudge'),
+    ]);
+    if (!lessons && !nudged) {
+      rows.push({ kind: 'upload_nudge', ...uploadNudgeNotice(lang), data: { to: '/courses' }, send_at: sendAt });
     }
   }
 

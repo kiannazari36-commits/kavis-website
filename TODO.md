@@ -482,5 +482,6 @@ Still open, in this order:
 - [x] 1.0.1 approved and live in the Turkish App Store (2 Dec 2026 13:41 TR time). The second stuck account (30 Nov 15:46) has finished its first steps.
 - [x] 3 Dec 2026: Kian updated from the App Store (1.0.1) and tried it: no problems seen. Demo account checked on live (1 Dec): 2 ready lessons, 1 upload left, trial not expiring, 1 of 2 device slots free.
 - [x] 8 Dec 2026: new sign-up e-mail to the owner (trigger `profiles_notify_signup` → Edge Function `notify-signup` → Resend). Tested locally and live (owner test mail, 200).
+- [x] 9 Dec 2026: one-time push nudge "Çalışmaya başlayalım mı?" (kind `upload_nudge`) for students who finished sign-up ≥ 20 h ago and have no lesson; written by `daily-planner` at the student's notify time, never twice. Tested locally (4 fake accounts), deployed live. 10 existing accounts get it on their next 04:xx run.
 - [x] 30 Nov 2026 11:33: App Store Small Business Program enrollment submitted (no associated accounts); Apple confirmed receipt, approval e-mail pending (goes to the developer account address).
 - [x] 30 Nov 2026: Kian had a lawyer friend look at Terms / Privacy and they approved; no paid legal review for now (cost). Tax side (accountant / tax office) still open.
